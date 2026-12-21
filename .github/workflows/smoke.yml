@@ -1,0 +1,24 @@
+name: Generic QEMU smoke
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - qemu_smoke.py
+      - test_qmp.py
+      - .github/workflows/smoke.yml
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install upstream distribution QEMU package
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends qemu-system-arm
+      - name: Unit tests (host only)
+        run: python3 -m unittest -v test_qmp.py
+      - name: QEMU generic isolated smoke
+        run: python3 qemu_smoke.py --output local-smoke.json
