@@ -1,0 +1,10 @@
+{
+  "scope": "generic migrated source verification and metadata-only capture summary; synthetic test inputs only",
+  "unit_tests": {
+    "count": 3,
+    "passed": 3
+  },
+  "upstream_archives_present": false,
+  "legacy_qemu_build": "not run",
+  "camera_specific_emulation": "not included"
+}
