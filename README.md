@@ -24,6 +24,10 @@ python qemu_smoke.py --output local-smoke.json
 - `SCOPE.md`: 研究层级、发布边界和审核流程。
 - `.github/workflows/smoke.yml`：标准 Ubuntu QEMU 软件包的通用虚拟机自动验收。
 
+## 已审核通用工具迁移
+
+见 [迁移批次说明](MIGRATION.md) 和 [3项合成测试结果](migration-validation.json)。通用上游源码归档校验/解包、脱敏本地 PCAP 元数据统计以及上游许可文本已加入。未分发历史归档、机型专用代码或真实数据。
+
 ## 研究状态
 
 此前私有研究记录了相机菜单/控制和本地传输控制握手，但原厂实时图像输出、原厂音视频编码、机内推流尚未验收。对应的通用独立主机侧推流实验另见 [LUMIX streaming reference](https://github.com/1400073430-eng/lumix-s5m2-streaming-reference)。这两个项目均不代表原厂固件已完成移植。
