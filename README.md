@@ -14,13 +14,13 @@ python qemu_smoke.py --dry-run
 python qemu_smoke.py --output local-smoke.json
 ```
 
-真实 QEMU 测试应返回：2 个 vCPU、128 MiB、初始暂停状态、正常退出。若未安装 QEMU，程序明确失败，不会将模拟 JSON 单元测试标记为整机启动成功。
+2026-12-21 [GitHub Actions 实测通过](https://github.com/1400073430-eng/lumix-s5m2-qemu-reference/actions/runs/50821423344)：QEMU 8.2.2，2 个 vCPU、128 MiB、初始暂停状态、正常退出。若未安装 QEMU，程序明确失败，不会将模拟 JSON 单元测试标记为整机启动成功。
 
 ## 文件
 
 - `qemu_smoke.py`: 本地 stdio QMP 测试器、隔离虚拟机参数及结果输出。
 - `test_qmp.py`: 七个独立的协议和参数单元测试（使用合成 QMP JSON）。
-- `validation.json`: 已实际验证的项目与当前限制。
+- `validation.json`: 主机单元测试及真实通用 QEMU CI 结果与限制。
 - `SCOPE.md`: 研究层级、发布边界和审核流程。
 - `.github/workflows/smoke.yml`：标准 Ubuntu QEMU 软件包的通用虚拟机自动验收。
 
