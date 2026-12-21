@@ -1,0 +1,14 @@
+{
+  "scope": "generic upstream ARM virt; host-only mock checks; no camera firmware",
+  "python": "3.12.16",
+  "unit_tests": {
+    "count": 7,
+    "passed": 7
+  },
+  "dry_run": "pass",
+  "actual_qemu_runtime": {
+    "status": "not tested",
+    "reason": "qemu-system-aarch64 unavailable in test environment"
+  },
+  "camera_specific_emulation": "not included"
+}
