@@ -7,8 +7,17 @@
   },
   "dry_run": "pass",
   "actual_qemu_runtime": {
-    "status": "not tested",
-    "reason": "qemu-system-aarch64 unavailable in test environment"
+    "status": "passed in GitHub Actions",
+    "scope": "generic ARM virt, no vendor firmware or OS",
+    "version": "8.2.2",
+    "cpu_count": 2,
+    "memory_bytes": 134217728,
+    "paused": true,
+    "exit_code": 0,
+    "pass": true,
+    "run_id": 50821423344,
+    "job_id": 156844687882,
+    "workflow_commit": "4669ccc327a0aa67b6fc0290e4f01d16b497de69"
   },
   "camera_specific_emulation": "not included"
 }
