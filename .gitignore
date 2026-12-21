@@ -25,3 +25,8 @@ __pycache__/
 private/
 firmware/
 local-*.json
+
+# Consolidated legacy input/config exclusions
+*.env
+.work/
+inputs/
