@@ -5,6 +5,7 @@ on:
     paths:
       - qemu_smoke.py
       - test_qmp.py
+      - legacy-tools/**
       - .github/workflows/smoke.yml
 permissions:
   contents: read
@@ -20,5 +21,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends qemu-system-arm
       - name: Unit tests (host only)
         run: python3 -m unittest -v test_qmp.py
+      - name: Synthetic legacy utility tests
+        run: python3 -m unittest discover -s legacy-tools -p test_legacy.py -v
       - name: QEMU generic isolated smoke
         run: python3 qemu_smoke.py --output local-smoke.json
